@@ -1,0 +1,32 @@
+# Generated artifacts — large binaries, never committed
+reference/artifacts/
+*.bin
+*.npy
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Build
+build/
+*.o
+*.obj
+*.exe
+*.wasm
+
+# Node / web
+node_modules/
+dist/
+
+# Editor
+.vscode/
+.DS_Store
+
+# Toolchains
+emsdk/
+
+# Claude
+.claude/
+
+
